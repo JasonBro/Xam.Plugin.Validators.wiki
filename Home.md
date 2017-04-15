@@ -6,7 +6,7 @@ To use this package, declare the following in the following namespace in in your
 
 	xmlns:v="clr-namespace:Xam.Plugin.Validators;assembly=Xam.Plugin.Validators"
 
-Then add the validators to your entries as attached properties:-
+Then add the validators to your entries as attached properties (click [**here**](https://github.com/JasonBro/Xam.Plugin.Validators/wiki/Validators) for a list of validators):-
 
 	<Entry Text="{Binding Name}" 
 			v:Validation.Validator="{v:EntryRequired IsValid={Binding IsNameValid}, ErrorLabel={Reference NameInvalid} }"
