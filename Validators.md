@@ -1,4 +1,3 @@
-# Validators
 There are several validators provided with this package
 
 ## EntryRequired
